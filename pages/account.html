@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>My Account - Poeme Japanese Bakery</title>
+    <meta name="theme-color" content="#d7b878">
+    <link rel="icon" type="image/png" href="/public/images/brand/poeme-icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/header-footer.css">
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+<body>
+
+    <header class="ega-header ega-pos--relative">
+        <div class="header-wrap">
+            <div id="menu-toggle"><div class="menu-wrap"><i></i><i></i><i></i></div></div>
+
+            <div id="logo" class="header-logo-block">
+                <a href="/" class="logo-link">
+                    <img src="/public/images/brand/poeme-logo.png" alt="Poeme Japanese Bakery" class="logo-img">
+                </a>
+                
+            </div>
+
+            <nav id="primary-menu" class="navigation--horizontal">
+                <div class="navigation-wrapper">
+                    <ul class="navigation ega-menu ega-ul">
+                        <li class="ega-menu__item">
+                            <a class="ega-menu__link" href="/"><span data-i18n="nav_home">Trang chủ</span></a>
+                        </li>
+                        <li class="ega-menu__item">
+                            <a class="ega-menu__link" href="/about"><span data-i18n="nav_about">Giới thiệu</span></a>
+                        </li>
+                        <li class="ega-menu__item has-child">
+                            <a class="ega-menu__link" href="/products">
+                                <span data-i18n="nav_products">Sản phẩm</span>
+                                <i class="fa-solid fa-caret-down"></i>
+                            </a>
+                            <div class="mega-menu">
+                                <div class="mega-menu-inner">
+                                    <div class="mobile-mega-card-header">
+                                        <h3 class="mobile-mega-heading" data-i18n="modal_cat_heading">Danh mục sản phẩm</h3>
+                                        <a href="/products" class="mobile-cat-all-link" data-i18n="crumb_all">Tất cả sản phẩm</a>
+                                    </div>
+                                    <div class="mega-menu-grid">
+                                        <div class="mega-col">
+                                            <a href="/products?cat=banh-kem-tuoi" class="mega-col-title" data-i18n="cat_banh_kem_tuoi">Bánh Kem Tươi</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?sub=dong-mousse" data-i18n="sub_mousse">Bánh Mousse</a></li>
+                                                <li><a href="/products?sub=dong-su-kem" data-i18n="sub_choux">Bánh Su Kem</a></li>
+                                                <li><a href="/products?sub=dong-tiramisu" data-i18n="sub_tiramisu">Bánh Tiramisu</a></li>
+                                                <li><a href="/products?sub=dong-tart-ngan-lop" data-i18n="sub_tart">Bánh Tart & Ngàn Lớp</a></li>
+                                                <li><a href="/products?sub=dong-banh-cuon-cat-mieng" data-i18n="sub_roll">Bánh Cuộn & Gato Cắt Miếng</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=banh-mi" class="mega-col-title" data-i18n="cat_banh_mi">Bánh Mì</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?sub=banh-mi-man-ngot" data-i18n="sub_bread_fresh">Bánh Mì Mặn & Bánh Mì Ngọt Tươi</a></li>
+                                                <li><a href="/products?sub=banh-mi-goi-sandwich" data-i18n="sub_bread_toast">Bánh Mì Gối & Sandwich</a></li>
+                                                <li><a href="/products?sub=banh-mi-cuon-nuong" data-i18n="sub_bread_roll">Bánh Mì Cuộn & Đồ nướng khác</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=banh-quy" class="mega-col-title" data-i18n="cat_banh_quy">Bánh Quy</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?sub=banh-quy-hu" data-i18n="sub_cookies_jar">Bánh Quy Hũ</a></li>
+                                                <li><a href="/products?sub=banh-quy-tui" data-i18n="sub_cookies_bag">Bánh Quy Túi</a></li>
+                                                <li><a href="/products?sub=banh-quy-hop" data-i18n="sub_cookies_box">Bánh Quy Hộp</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=banh-gato" class="mega-col-title" data-i18n="cat_banh_gato">Bánh Gato</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?sub=banh-gato-nguyen-chiec" data-i18n="sub_gato_whole">Bánh sinh nhật nguyên chiếc</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=nuoc" class="mega-col-title" data-i18n="cat_nuoc">Đồ Uống</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?cat=nuoc" data-i18n="cat_nuoc">Đồ Uống</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=snack" class="mega-col-title" data-i18n="cat_snack">Snacks</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?cat=snack" data-i18n="cat_snack">Snacks</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="mega-col">
+                                            <a href="/products?cat=phu-kien" class="mega-col-title" data-i18n="cat_phu_kien">Phụ Kiện</a>
+                                            <ul class="mega-sub-list">
+                                                <li><a href="/products?sub=phu-kien-sinh-nhat" data-i18n="sub_accessories_party">Phụ kiện trang trí sinh nhật & tiệc</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="ega-menu__item">
+                            <a class="ega-menu__link" href="/stores"><span data-i18n="nav_stores">Danh sách cửa hàng</span></a>
+                        </li>
+                        <li class="ega-menu__item">
+                            <a class="ega-menu__link" href="/contact"><span data-i18n="nav_contact">Liên hệ</span></a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+                        <div class="header-right ega-d--flex">
+                <div class="header-action-group">
+                    <button type="button" class="header-action-btn btn-search-toggle" id="btnHeaderSearch" title="Tìm kiếm" data-i18n-title="search_btn" aria-label="Tìm kiếm" data-i18n-aria="search_btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <a class="header-action-btn cart-count" href="/cart" title="Giỏ hàng" data-i18n-title="cart_title" aria-label="Giỏ hàng" data-i18n-aria="cart_title">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-num">0</span>
+                    </a>
+                </div>
+                <div class="lang-switch" id="langSwitch" role="group" aria-label="Language Switcher" data-i18n-aria="lang_switcher_label">
+                    <span class="lang-slider"></span>
+                    <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="vi">VI</button>
+                </div>
+            </div>
+
+            <div class="header-search-bar" id="headerSearchBar">
+                <form class="header-search-form" id="headerSearchForm">
+                    <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+                    <input type="text" id="headerSearchInput" placeholder="Tìm kiếm bánh kem, bánh mì, bánh quy..." autocomplete="off" maxlength="80" data-i18n-ph="search_placeholder">
+                    <button type="submit" class="search-bar-btn"><span data-i18n="search_btn">Tìm kiếm</span></button>
+                    <button type="button" class="search-bar-close" id="btnSearchClose" title="Đóng" data-i18n-title="btn_close" aria-label="Đóng" data-i18n-aria="btn_close">&times;</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb-wrap">
+        <div class="ega-container">
+            <a href="/" data-i18n="crumb_home">Home</a> <span>/</span> <strong data-i18n="account_crumb">Account</strong>
+        </div>
+    </div>
+
+    <main class="account-page" id="accountPage">
+        <div class="ega-container">
+            <h1 class="account-page-title" data-i18n="account_heading">My Account</h1>
+
+            <div class="account-grid">
+                <aside class="account-card">
+                    <h2 class="account-card-title" data-i18n="account_profile_heading">Account Information</h2>
+                    <div class="account-info-list">
+                        <div class="account-info-item">
+                            <span class="account-info-label" data-i18n="account_name_label">Full Name</span>
+                            <span class="account-info-value" id="accFullName"></span>
+                        </div>
+                        <div class="account-info-item">
+                            <span class="account-info-label" data-i18n="account_email_label">Email</span>
+                            <span class="account-info-value" id="accEmail"></span>
+                        </div>
+                        <div class="account-info-item">
+                            <span class="account-info-label" data-i18n="account_phone_label">Phone Number</span>
+                            <span class="account-info-value" id="accPhone"></span>
+                        </div>
+                        <div class="account-info-item">
+                            <span class="account-info-label" data-i18n="account_created_label">Member Since</span>
+                            <span class="account-info-value" id="accCreatedAt"></span>
+                        </div>
+                    </div>
+                    <button type="button" id="btnLogout" class="btn-finish-order account-logout-btn" data-i18n="account_logout_btn">Sign Out</button>
+                </aside>
+
+                <section class="account-card">
+                    <h2 class="account-card-title" data-i18n="account_orders_heading">Order History</h2>
+
+                    <div id="accOrdersList" class="account-orders-list"></div>
+
+                    <div id="accOrdersEmpty" class="account-orders-empty" style="display: none;">
+                        <i class="fa-solid fa-receipt"></i>
+                        <h3 data-i18n="account_orders_empty_title">No orders yet</h3>
+                        <p data-i18n="account_orders_empty_desc">You have not placed any orders with this account yet.</p>
+                        <a href="/products" class="btn-finish-order account-empty-cta" data-i18n="account_orders_empty_cta">Explore Products</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <div class="floating-contact" id="floatingContactWidget">
+        <div class="float-action-list" id="floatActionList">
+            <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer" class="float-btn float-call" title="Hotline tư vấn" data-i18n-title="float_hotline">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer" class="float-btn float-messenger" title="Nhắn tin Messenger" data-i18n-title="float_messenger">
+                <i class="fa-brands fa-facebook-messenger"></i>
+            </a>
+            <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer" class="float-btn float-discord" title="Cộng đồng Discord" data-i18n-title="float_discord">
+                <i class="fa-brands fa-discord"></i>
+            </a>
+        </div>
+        <button type="button" class="float-btn float-toggle" id="btnToggleContact" title="Thu gọn liên hệ" data-i18n-title="float_toggle" aria-label="Thu gọn liên hệ" data-i18n-aria="float_toggle">
+            <i class="fa-solid fa-headset icon-closed"></i>
+            <i class="fa-solid fa-xmark icon-opened"></i>
+        </button>
+    </div>
+
+    <footer>
+        <div class="ega-container">
+            <div class="ega-footer">
+                <div class="ega-row">
+                    <div class="footer-menu-1 ega-col-lg-3 ega-col-12">
+                        <h2 class="footer-title" data-i18n="foot_policy_title">CHÍNH SÁCH</h2>
+                        <ul class="ega-ul ega-color--initial">
+                            <li><a href="/about" class="bold" data-i18n="foot_policy_1">Chính sách mua hàng, vận chuyển và đổi trả</a></li>
+                            <li><a href="/about" data-i18n="foot_policy_2">Chính sách an toàn thực phẩm</a></li>
+                            <li><a href="/about" data-i18n="foot_policy_3">Chính sách bảo mật</a></li>
+                            <li><a href="/about" data-i18n="foot_policy_4">Điều khoản dịch vụ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-menu-2 ega-col-lg-3 ega-col-12">
+                        <h2 class="footer-title" data-i18n="foot_info_title">THÔNG TIN</h2>
+                        <ul class="ega-ul ega-color--initial">
+                            <li><a href="/about" class="bold" data-i18n="foot_info_1">Về Poeme Japanese Bakery</a></li>
+                            <li><a href="/stores" data-i18n="foot_info_2">Danh sách 10 cửa hàng</a></li>
+                            <li><a href="/search" data-i18n="foot_info_3">Tra cứu sản phẩm</a></li>
+                            <li><a href="/about" data-i18n="foot_info_4">Tuyển dụng</a></li>
+                            <li><a href="/contact" data-i18n="contact_heading">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-menu-3 ega-col-lg-3 ega-col-12">
+                        <h2 class="footer-title" data-i18n="foot_cats_title">DANH MỤC BÁNH</h2>
+                        <ul class="ega-ul ega-color--initial">
+                            <li><a href="/products?cat=banh-gato" class="bold" data-i18n="cat_cakes">Bánh kem</a></li>
+                            <li><a href="/products?cat=banh-mi" data-i18n="cat_breads">Bánh mì</a></li>
+                            <li><a href="/products?cat=banh-quy" data-i18n="cat_cookies">Bánh quy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-sub ega-col-lg-3 ega-col-12">
+                        <div class="footer-form-wrap">
+                            <h2 class="footer-title" data-i18n="foot_sub_title">ĐĂNG KÍ NHẬN TIN</h2>
+                            <p class="sub-text" data-i18n="foot_sub_desc">Để nhận các chương trình ưu đãi đặc biệt sớm nhất từ Poeme</p>
+                            <form class="footer-email-form">
+                                <input type="email" placeholder="Nhập email của bạn..." maxlength="80" required data-i18n-ph="foot_sub_ph">
+                                <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                            </form>
+                            <div class="footer-social ega-clearfix">
+                                <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://discord.gg/poeme" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-copyright">
+                    <p class="copyright-line">
+                        <em data-i18n="foot_copy">Dự án này được phát triển phục vụ học tập. Toàn bộ hình ảnh, bố cục và tư duy giao diện được tái hiện tỉ mỉ từ <a href="https://freshgarden.vn" target="_blank" rel="noopener noreferrer" class="brand-link">Fresh Garden</a>.</em>
+                    </p>
+                    <p class="copyright-sub" style="margin-top: 10px;" data-i18n="foot_brand_copy">
+                        Tất cả bản quyền giao diện và thương hiệu gốc thuộc về đơn vị sở hữu <a href="https://poemecake.vn" target="_blank" rel="noopener noreferrer" class="brand-link">Poeme Japanese Bakery</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
